@@ -1,0 +1,24 @@
+{
+  "generatedAt": "2026-05-05T21:48:00Z",
+  "faaCycle": "2026-04-16",
+  "counts": {
+    "total": 91331,
+    "faaAirports": 19445,
+    "faaFixes": 70207,
+    "faaNavaids": 1638,
+    "openAipAirports": 2463,
+    "openAipNavaids": 650,
+    "mergedDuplicates": 3072
+  },
+  "sources": {
+    "faa": {
+      "apt": "https://nfdc.faa.gov/webContent/28DaySub/extra/16_Apr_2026_APT_CSV.zip",
+      "fix": "https://nfdc.faa.gov/webContent/28DaySub/extra/16_Apr_2026_FIX_CSV.zip",
+      "nav": "https://nfdc.faa.gov/webContent/28DaySub/extra/16_Apr_2026_NAV_CSV.zip"
+    },
+    "openaip": {
+      "apt": "https://storage.googleapis.com/29f98e10-a489-4c82-ae5e-489dbcd4912f/us_apt.ndgeojson",
+      "nav": "https://storage.googleapis.com/29f98e10-a489-4c82-ae5e-489dbcd4912f/us_nav.ndgeojson"
+    }
+  }
+}
